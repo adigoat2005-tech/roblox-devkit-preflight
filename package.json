@@ -1,0 +1,11 @@
+{
+  "name": "roblox-devkit-preflight",
+  "version": "0.1.0",
+  "description": "Offline, read-only preflight checks for Rojo-based Roblox projects",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.20.0"},
+  "bin": {"rbx-preflight": "./bin/preflight.js"},
+  "scripts": {"test": "node --test", "demo": "node bin/preflight.js examples/demo/default.project.json"},
+  "exports": "./src/index.js"
+}

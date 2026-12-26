@@ -1,0 +1,8 @@
+node_modules/
+coverage/
+preflight*.html
+preflight*.json
+*.rbxl
+*.rbxlx
+.env
+.DS_Store
