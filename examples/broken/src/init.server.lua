@@ -1,0 +1,1 @@
+print("Conflicting init example")
